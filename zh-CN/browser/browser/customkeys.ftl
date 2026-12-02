@@ -21,6 +21,7 @@ customkeys-file-copy-tab-url = 复制标签页网址
 customkeys-file-focus-search = 聚焦于搜索栏
 customkeys-history-reopen-tab = 重新打开上次关闭的标签页
 customkeys-history-reopen-window = 重新打开上次关闭的窗口
+customkeys-history-reopen-tab-current-window = 重新打开当前窗口中上次关闭的标签页
 customkeys-sidebar-toggle = 打开/关闭侧栏
 customkeys-view-bookmarks-toolbar = 打开/关闭书签工具栏
 customkeys-view-picture-in-picture = 画中画
@@ -57,7 +58,9 @@ customkeys-nav-select-tab-8 = 转到标签页 8
 customkeys-nav-select-last-tab = 转到末尾标签页
 customkeys-nav-toggle-mute = 静音/取消静音
 customkeys-edit-find-previous = 查找上一个
+customkeys-edit-find-selection = 查找所选内容
 customkeys-tools-screenshot = 截图
+customkeys-tools-lock-windows = 锁定隐私窗口
 customkeys-category-navigation-2 =
     .heading = 导航
 customkeys-caution-message = 此功能为实验功能，可能无法按预期工作。
@@ -84,6 +87,16 @@ customkeys-key-new =
     .label = 按下新的键：
 # Displayed below the action label (e.g. "Undo") when the shortcut cannot be changed.
 customkeys-key-unchangeable = （无法更改）
+# Displayed below the action label (e.g. "Undo") when the user has assigned the
+# shortcut in the operating system's keyboard settings (System Settings on
+# macOS). That shortcut is used instead of any shortcut set here, and it can't
+# be changed here. Translate "keyboard settings" the way the operating system
+# names these settings in your language. "set" here means "assigned".
+customkeys-key-system-assigned =
+    { PLATFORM() ->
+        [macos] （在 macOS 键盘设置中指定）
+       *[other] （在系统键盘设置中指定）
+    }
 
 ## Confirmation dialogs
 

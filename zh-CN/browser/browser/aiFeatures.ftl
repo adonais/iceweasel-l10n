@@ -32,24 +32,21 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .description = 按侧重的需求选择模型。
     .label = 助理模型
+smart-window-model-section-v2 =
+    .description = 模型是聊天和执行操作的核心。
+    .label = 模型
 smart-window-model-radio-group =
     .aria-label = 助理模型
 smart-window-model-learn-link = 了解模型
+smart-window-model-auto =
+    .description = 由{ -smart-window-brand-name }根据任务选择最合适的模型
+    .label = 自动选择模型
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection
 ##   $model (string) - The name of the AI model
 ##   $ownerName (String) - The name of owner of the AI model
 
-smart-window-model-fast =
-    .description = { $ownerName } 的 { $model } 模型
-    .label = 快速：迅捷回答
-smart-window-model-flexible =
-    .description = { $ownerName } 的 { $model } 模型
-    .label = 灵活：满足大多数需求
-smart-window-model-personal =
-    .description = { $ownerName } 的 { $model } 模型
-    .label = 个人化：提供最懂您的回答
 smart-window-model-custom =
     .label = 自定义：使用您自己的大语言模型
 smart-window-model-custom-name =
@@ -68,6 +65,9 @@ smart-window-model-custom-save =
 smart-window-model-custom-save-confirmation = 模型详细信息已保存，开始新聊天以测试。
 ai-window-memories-section =
     .description = { -brand-short-name } 可从您的活动中学习，以创建记忆。此类数据有助于提供个性化的回复，且将存储在此设备本地。
+    .label = 记忆
+ai-window-memories-section-v2 =
+    .description = { -brand-short-name } 可从您的活动中学习，从而创建记忆。记忆存储在您设备本地，帮助提供为您优化的体验。
     .label = 记忆
 ai-window-learn-from-chat-activity =
     .label = 从{ -smart-window-brand-name }内的聊天学习
@@ -101,8 +101,17 @@ smart-window-model-fast-v2 =
     .description = 快速回答问题，最适合注重速度的需求。全名：{ $model } by { $ownerName }
     .label = { $shortName }：快速
 smart-window-model-flexible-v2 =
-    .description = 能够应对各式各样的任务。全名：{ $model } by { $ownerName }
+    .description = 可应对各式任务。全名：{ $model } by { $ownerName }
     .label = { $shortName }：灵活
 smart-window-model-personal-v2 =
     .description = 为提供个性化帮助而构建，支持多种语言。全名：{ $model } by { $ownerName }
     .label = { $shortName }：个人化
+smart-window-model-qwen =
+    .description = 可应对各式任务。全名：{ $model } by { $ownerName }
+    .label = { $shortName }
+smart-window-model-mistral =
+    .description = 适合用于多语言聊天和浏览。全名：{ $model } by { $ownerName }
+    .label = { $shortName }
+smart-window-model-gemini =
+    .description = 适用于快问快答。全名：{ $model } by { $ownerName }
+    .label = { $shortName }

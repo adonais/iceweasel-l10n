@@ -5,11 +5,17 @@
 mini-window-close-button =
     .label = 关闭
     .tooltiptext = 关闭
-# Moves the tab in the mini window back to the original window
-# it came from.
+# These strings are used to label and tooltip the button that moves the
+# contents of a mini window into the window from where the mini window was
+# originally opened.
 mini-window-restore-button =
     .label = 还原标签页
     .tooltiptext = 还原标签页
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = 将标签页移动到窗口
+    .tooltiptext = 将标签页移动到窗口
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -60,6 +66,17 @@ move-to-mini-window =
            *[other] 移动到迷你窗口
         }
     .accesskey = M
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] 迷你窗口
+           *[other] 迷你窗口
+        }
+    .accesskey = M
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -71,5 +88,9 @@ mini-window-overlay-instructions = 拖动或点击以选择区域，并移至迷
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = 选择移至迷你窗口的区域
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = 页面区域
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = 整个页面
 mini-window-panel-move-selection = 所选区域
 mini-window-panel-move-full-tab = 整个标签页

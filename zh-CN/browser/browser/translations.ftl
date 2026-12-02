@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = 正在翻译
 translations-panel-settings-button =
     .aria-label = 管理翻译设置
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = 翻译此页面
+urlbar-translations-button-intro-2 =
+    .tooltiptext = 试试 { -brand-shorter-name } 注重隐私的翻译功能
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = 要翻译此页面吗？
 translations-panel-translate-button =
     .label = 翻译
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = 分屏打开即时翻译
+    .tooltiptext = 分屏打开即时翻译
 translations-panel-translate-button-loading =
     .label = 请稍候…
 translations-panel-translate-cancel =

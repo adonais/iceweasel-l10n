@@ -1119,9 +1119,6 @@ newtab-weather-search-back-button =
 # lists matching locations as the user types.
 newtab-weather-location-search-results =
     .aria-label = 建议的位置
-newtab-weather-cancel-input =
-    .aria-label = 取消
-    .title = 取消
 # "Current" refers to the user's physical/geographic location detected via geolocation.
 newtab-weather-change-location-search-use-current =
     .label = 使用当前位置
@@ -1319,12 +1316,18 @@ newtab-report-ads-reason-inappropriate =
     .label = 内容不当
 newtab-report-ads-reason-seen-it-too-many-times =
     .label = 推荐次数过多
+newtab-report-ads-reason-scam =
+    .label = 诈骗或欺诈
+newtab-report-ads-reason-misleading =
+    .label = 有误导性或虚假陈述
+newtab-report-ads-reason-offensive =
+    .label = 有冒犯性或内容不当
 newtab-report-content-wrong-category =
     .label = 分类错误
 newtab-report-content-outdated =
     .label = 过时
 newtab-report-content-inappropriate-offensive =
-    .label = 不适宜或具有冒犯性
+    .label = 内容不当或具有冒犯性
 newtab-report-content-spam-misleading =
     .label = 垃圾信息或具有误导性
 newtab-report-content-requires-payment-subscription =
@@ -1372,10 +1375,6 @@ newtab-widget-lists-menu-create = 创建新清单
 newtab-widget-lists-menu-delete = 删除此清单
 newtab-widget-lists-menu-copy = 复制清单到剪贴板
 newtab-widget-lists-menu-learn-more = 详细了解
-# "Change" is a verb here: the button switches which list is shown
-newtab-widget-lists-change-list =
-    .aria-label = 更换清单
-    .title = 更换清单
 newtab-widget-lists-button-add-item = 添加项目
 newtab-widget-lists-input-add-an-item2 =
     .aria-label = 添加项目
@@ -1785,8 +1784,6 @@ newtab-sports-widget-team-tbd = 待定
 newtab-sports-widget-message-wallpapers-title = 换上新壁纸，迎接世界杯
 newtab-sports-widget-message-wallpapers-body = 赛事期间，将赛场活力注入浏览器
 newtab-sports-widget-message-wallpapers-cta = 选择壁纸
-newtab-sports-widget-message-wallpapers-semifinals-title = 换上新壁纸，迎接半决赛
-newtab-sports-widget-message-wallpapers-semifinals-body = 迎接最盛大的世界杯比赛。
 newtab-sports-widget-message-add-widgets-cta =
     .label = 添加小组件
 newtab-sports-widget-message-day-in-play-title = 使用 { -brand-product-name } 小组件，全天候关注精彩赛事
@@ -1842,6 +1839,20 @@ newtab-clock-widget-search-back-button =
 newtab-clock-widget-search-location-input2 =
     .aria-label = 搜索城市
     .placeholder = 搜索城市
+# "Nickname (optional)" refers to a custom, user-defined label for a saved location
+# (e.g., "Home", "Office", or "School") to make it easier to recognize.
+# Not to be translated as a legal name, username, or alias used for identity verification.
+# The description counts down as the user types.
+# Variables:
+#   $count (number) - How many more characters the nickname can have.
+newtab-clock-widget-input-nickname2 =
+    .aria-label = 别名（选填）
+    .description =
+        { $count ->
+           *[other] 剩余 { $count } 个字符
+        }
+    .label = 别名（选填）
+    .placeholder = 添加别名
 newtab-clock-widget-search-location-input =
     .aria-label = 搜索城市
     .label = 位置

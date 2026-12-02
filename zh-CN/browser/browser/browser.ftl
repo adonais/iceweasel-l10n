@@ -3,9 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # The non-variable portion of this MUST match the translation of
-# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+# "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } 隐私浏览
-# This MUST match the translation of "BRIEF_APP_DESC" in custom.properties
+# This MUST match the translation of "brief-app-desc" in installer/custom.ftl
 browser-shortcut-description = 浏览快如风，隐私断跟踪
 # This is the initial default title for the browser window.
 # It gets updated based on loaded tabs or private browsing state.
@@ -127,6 +127,17 @@ urlbar-result-menu-remove-top-site = 移除此常用网站
     .accesskey = T
 urlbar-result-menu-manage-firefox-suggest2 = 管理 { -firefox-suggest-brand-name }
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative division (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location3 = 报告位置不准确
+    .accesskey = R
+urlbar-result-menu-show-less-frequently3 = 减少显示
+    .accesskey = f
+urlbar-result-menu-dont-show-weather-suggestions3 = 不再显示天气建议
+    .accesskey = n
 # Some urlbar suggestions show the user's approximate location as automatically
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
 # user tell Firefox that the location is not accurate. Typically the location
@@ -306,6 +317,11 @@ search-one-offs-add-engine =
     .aria-label = 添加搜索引擎“{ $engineName }”
     .label = 添加“{ $engineName }”
     .tooltiptext = 添加搜索引擎“{ $engineName }”
+# When more than 5 engines are offered by a web page, they are grouped in a
+# submenu using this as its label.
+search-one-offs-add-engine-menu2 =
+    .label = 添加搜索引擎
+    .accesskey = h
 # When more than 5 engines are offered by a web page, they are grouped in a
 # submenu using this as its label.
 search-one-offs-add-engine-menu =
@@ -642,6 +658,11 @@ urlbar-page-action-button =
     .tooltiptext = 页面操作
 urlbar-revert-button =
     .tooltiptext = 在地址栏中显示网址
+# Title of address bar results for bookmark keyword searches.
+# Variables:
+#  $domain (String): The domain name of the bookmark.
+#  $searchTerms (String): The search terms the user is typing. Never empty.
+urlbar-result-bookmark-keyword-search = { $domain }：{ $searchTerms }
 
 ## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
 ## results with last-visited dates like history and top sites, these strings
@@ -809,6 +830,9 @@ urlbar-result-realtime-opt-in-not-now = 暂时不要
 urlbar-result-realtime-opt-in-dismiss = 知道了
 urlbar-result-realtime-opt-in-dismiss-all2 = 不再显示此类建议
 # This string is shown in the result menu.
+urlbar-result-menu-dont-show-market3 = 不再显示市场建议
+    .accesskey = n
+# This string is shown in the result menu.
 urlbar-result-menu-dont-show-market2 = 不再显示市场建议
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = 不再显示此类建议
@@ -854,6 +878,66 @@ urlbar-result-dates-today = { $name } · 今天
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · 今天结束
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = 不显示航班状态建议
+    .accesskey = n
+urlbar-result-flight-status-status-ontime = 准点
+urlbar-result-flight-status-status-inflight = 飞行中
+urlbar-result-flight-status-status-arrived = 到达
+urlbar-result-flight-status-status-cancelled = 取消
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = 延误至 { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = 剩余 { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city }（{ $code }）
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }（{ $airlineName }）
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = 航班状态建议
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } 对 { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } { $time }
+urlbar-result-sports-status-live = 进行中
+urlbar-result-sports-status-final = 比赛结束
+urlbar-result-menu-dont-show-sports = 不显示体育建议
+    .accesskey = n
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = 体育建议
 
 ## Strings used for buttons in the urlbar
 
@@ -987,11 +1071,19 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = 近期搜索
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = 快捷方式
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
     .label = { $engine } 热门搜索
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show3 = 不再显示热门搜索
+    .accesskey = n
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show2 = 不再显示热门搜索
     .accesskey = D
@@ -1153,6 +1245,7 @@ qrcode-save-button =
     .label = 保存
 qrcode-window-title = 二维码
 qrcode-dialog-title = 二维码
+qrcode-dialog-title-download-mobile = 下载移动版 { -brand-product-name }
 qrcode-image =
     .aria-label = 二维码
 qrcode-close-button =
@@ -1256,6 +1349,42 @@ plugin-crashed-notification-submit-button =
     .label = 提交崩溃报告
     .accesskey = S
 
+## Notification bar shown after the user chooses to visit a site flagged by Safe Browsing
+
+safebrowsing-deceptive-site-message = 诈骗网站！
+safebrowsing-reported-attack-site-message = 此页面据举报有攻击行为！
+safebrowsing-reported-unwanted-site-message = 此网站被举报提供流氓软件！
+safebrowsing-reported-harmful-site-message = 举报恶意网站！
+safebrowsing-get-me-out-of-here-button =
+    .label = 带我离开！
+    .accesskey = G
+safebrowsing-not-a-deceptive-site-button =
+    .label = 这不是诈骗网站…
+    .accesskey = D
+safebrowsing-not-an-attack-site-button =
+    .label = 这不是一个有害网站…
+    .accesskey = a
+
+## Notification bar shown when a captive portal is blocking network access
+## and requires the user to log in before browsing.
+
+captive-portal-info-message = 您必须先登录此网络才能访问互联网。
+# Shown in all tabs except the login page tab. Clicking it shows the portal
+# login page tab.
+captive-portal-show-login-page-button =
+    .label = 打开网络登录页面
+
+## Notification bar shown when the user tries to visit a local host, but a
+## search page was already loaded for the given word by the time the DNS
+## request recognized it.
+## Variables:
+##   $hostName (String) - The recognized host (for example, “http://example/”).
+
+keyword-uri-fixup-message = 您是要访问 { $hostName } 吗？
+keyword-uri-fixup-go-to-button =
+    .label = 是，带我前往 { $hostName }
+    .accesskey = Y
+
 ## Password save/update panel
 
 panel-save-update-username-2 =
@@ -1275,6 +1404,9 @@ menu-share-windows =
 menu-share-copy-links =
     .label = 复制 { $count } 个链接
     .accesskey = L
+menu-share-windows2 =
+    .label = 更多选项
+    .accesskey = M
 ui-tour-info-panel-close =
     .tooltiptext = 关闭
 
@@ -1450,9 +1582,6 @@ reset-pbm-toolbar-button2 =
 ## Fire button. Clears the whole browsing session, then closes every window and
 ## opens a new one.
 
-fire-button-toolbar-button =
-    .label = 删除部分或所有浏览数据
-    .tooltiptext = 删除部分或所有浏览数据
 fire-button-panel-heading = 确定要删除所有浏览数据吗？
 fire-button-panel-description = 这将删除历史记录、Cookie 和网站数据，并退出网站登录。本窗口将关闭，然后 { -brand-short-name } 会打开新窗口。
 fire-button-panel-choose-description = 若不想全部删除，也可选择要删除的数据。
@@ -1592,6 +1721,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = 增强型跟踪保护已开启
 trustpanel-etp-label-disabled = 增强型跟踪保护已关闭
+trustpanel-etp-label-redesign = 增强型跟踪保护
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1602,6 +1732,9 @@ trustpanel-etp-toggle-off =
     .aria-label = 增强型跟踪保护：已对 { $host } 关闭
 trustpanel-etp-description-enabled = 若网站功能异常，请尝试关闭保护。
 trustpanel-etp-description-disabled = { -brand-product-name } 认为大公司应该减少对您的跟踪。开启保护功能后，我们将尽可能拦截跟踪器。
+trustpanel-trackercount-label = 在地址栏显示拦截的跟踪器
+trustpanel-trackercount-toggle =
+    .aria-label = 在地址栏显示拦截的跟踪器
 trustpanel-connection-label-secure = 连接安全
 trustpanel-connection-label-insecure = 连接不安全
 trustpanel-header-enabled = { -brand-product-name } 正在防护
@@ -1611,7 +1744,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } 发现可疑�
 trustpanel-header-disabled = 您已关闭保护
 trustpanel-description-disabled = { -brand-product-name } 已暂停保护，建议重新启用。
 trustpanel-clear-cookies-button = 清除 Cookie 和网站数据
+trustpanel-delete-site-data-button = 删除网站数据
+trustpanel-fix-site-issue-button = 修复网站问题
 trustpanel-privacy-link = 隐私设置
+trustpanel-manage-settings-button = 管理设置
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1621,10 +1757,23 @@ trustpanel-clear-cookies-subview-button-clear = 清除
 trustpanel-clear-cookies-subview-button-cancel = 取消
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = 删除 { $host } 的网站数据
+trustpanel-clear-cookies-description-redesign = 将退出网站登录，并可能清空购物车。
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = 连接保护：{ $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = 连接信息：{ $host }
+trustpanel-connection-secure = 网站连接安全。
+trustpanel-connection-not-secure = 网站连接不安全。
+trustpanel-connection-not-secure-description = 请避免输入密码或信用卡等信息，以免被窃取。
 trustpanel-siteinformation-morelink = 更多网站信息
 trustpanel-blocker-see-all = 查看全部
+trustpanel-blocker-see-trackers-button = 查看跟踪器
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1637,6 +1786,11 @@ urlbar-trust-icon-notsecure-label = 不安全
 # Variables
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label = 已拦截 { $count } 个跟踪器
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip = 已在此网站上拦截 { $count } 个跟踪器
+urlbar-trust-icon-no-trackers-found-tooltip = 未在此网站上发现跟踪器
+urlbar-trust-icon-tracking-protection-off-tooltip = 已对此网站关闭跟踪保护
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1647,6 +1801,16 @@ trustpanel-tracking-header = 为使网站正常运作，{ -brand-product-name } 
 trustpanel-tracking-description = 拦截跟踪器可能会使某些按钮、表单、登录信息栏无法正常工作。
 trustpanel-insecure-section-header = 您的连接不安全
 trustpanel-insecure-description = 您发送到此网站的数据未加密，其可被查看、窃取、改动。
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = 网站无法正常使用？请尝试以下步骤。
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = 请关闭以下功能，看看能否解决问题：
+trustpanel-report-broken-site-button = 反馈网站问题
+trustpanel-report-broken-site-description = 您的反馈可帮助我们为全体用户改进 { -brand-short-name }。
 trustpanel-list-label-tracking-cookies = { $count } 个跨站跟踪性 Cookie
 trustpanel-list-label-tracking-content = 跟踪性内容
 trustpanel-list-label-fingerprinter = { $count } 个数字指纹跟踪程序
@@ -1671,6 +1835,22 @@ trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name }
 trustpanel-breachalerts-anonymous-breached-button-dismiss = 知道了
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = 开始免费扫描
 trustpanel-blocker-section-header2 = 已在此网站上拦截 <span data-l10n-name="count">{ $count }</span> 个跟踪器
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = 扩展
+trustpanel-site-issue-step-vpn = 内置 VPN
+trustpanel-site-issue-step-etp = 增强型跟踪保护
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign = { -brand-short-name } 在此网站上拦截了 <span data-l10n-name="count">{ $count }</span> 个跟踪器
+trustpanel-blocker-description-redesign = 已阻止这些跟踪器收集浏览信息。
+trustpanel-no-trackers-header-redesign = 未在此网站上发现跟踪器
+trustpanel-no-trackers-description-redesign = { -brand-short-name } 未检查出已知跟踪器。
+trustpanel-etp-off-description-redesign = 开启保护功能后，{ -brand-short-name } 将阻止已知跟踪器收集浏览信息。
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

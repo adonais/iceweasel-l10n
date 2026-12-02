@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = 近期聊天紀錄
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = 新分頁
+main-context-menu-open-link-new-smart-window-2 =
+    .label = 用新 { -smart-window-brand-name }開啟
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -98,28 +101,16 @@ aiwindow-website-chip-remove-button =
 ## Firstrun onboarding
 
 aiwindow-firstrun-title = 歡迎使用{ -smart-window-brand-name }
-aiwindow-firstrun-model-title = 什麼東西對您來說最重要？
 aiwindow-firstrun-model-title-v2 = 挑選模型開始使用
-aiwindow-firstrun-model-subtitle = 挑選一套能夠為{ -smart-window-brand-name }提供強大威力的模型，可隨時切換。
 aiwindow-firstrun-model-subtitle-v2 = 每套模型都可以幫助您在分頁間進行摘要、比對、探索。可隨時切換。
-aiwindow-firstrun-model-fast-label = 快速
-aiwindow-firstrun-model-fast-body = 快速回答
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = 快速：{ $shortName }
 aiwindow-firstrun-model-fast-body-v2 = 最適合用來快問快答
-# $model (string) - The name of the AI model
-# $ownerName (string) - The name of the model owner/provider
-# $shortName (string) - The short name of the model version
-aiwindow-firstrun-model-chip-subtitle = 由 { $ownerName } 提供的 { $model } 模型
-aiwindow-firstrun-model-allpurpose-label = 靈活
-aiwindow-firstrun-model-allpurpose-body = 適合大部分需求
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-flexible-label = 靈活：{ $shortName }
 aiwindow-firstrun-model-flexible-body = 準備好接受各種類型工作
 # Recommended represents the chat brand and model we recommend for users. Only affects European users.
 aiwindow-firstrun-model-recommended = 推薦
-aiwindow-firstrun-model-personal-label = 個人化
-aiwindow-firstrun-model-personal-body = 針對您量身打造的回答
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-personal-label-v2 = 個人化：{ $shortName }
 aiwindow-firstrun-model-personal-body-v2 = 為不同語言的個人化輔助而打造
@@ -133,16 +124,25 @@ aiwindow-input-model-select-button-label-fast = 快速
 aiwindow-input-model-select-button-label-allpurpose = 靈活
 aiwindow-input-model-select-button-label-personal = 個人化
 aiwindow-input-model-select-button-label-custom = 自訂
-aiwindow-input-model-select-button-description-custom = 自備 LLM
-# Variables:
-# $ownerName (string) - The name of the model owner/provider
-# $model (string) - The model name
-aiwindow-input-model-select-menu-item-description = { $ownerName } { $model }
-aiwindow-input-model-select-menu-item-description-custom = 自備 LLM
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = 自動
 aiwindow-input-model-select-default-badge =
     .label = 預設
     .title = 選擇的預設模型
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = 推薦
+    .title = 推薦模型
 aiwindow-input-model-select-settings-link = 模型選項
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name }會挑選最適合您任務的模型
+aiwindow-input-model-select-fast-description = 最適合用來快問快答
+aiwindow-input-model-select-flexible-description = 準備好接受各種類型工作
+aiwindow-input-model-select-personal-description = 若您會使用多種語言聊天與瀏覽網頁，這個最適合您
 
 ## Firstrun memories onboarding
 
@@ -405,3 +405,66 @@ smartwindow-onboarding-default-window =
     .label = 預設以 { -smart-window-brand-name }啟動
 smartwindow-onboarding-save =
     .label = 儲存並繼續
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = 從其他來源填寫
+ai-smart-form-fill-autocomplete-loading = 載入中
+ai-smart-form-fill-autocomplete-sources-label = 從其他來源填寫
+ai-smart-form-fill-autocomplete-choose-tabs = 開啟或選擇與此表單相關的頁面，以取得自動填寫建議
+ai-smart-form-fill-autocomplete-open-tabs = 開啟與此表單相關的頁面，以取得自動填寫建議
+ai-smart-form-fill-close-review-button =
+    .label = 關閉
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count = { $tabs } 個分頁
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = 編輯來源
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = 編輯來源
+ai-smart-form-fill-suggested-tabs-heading = 建議的分頁
+ai-smart-form-fill-other-tabs-heading = 其他分頁
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = 切換「{ $tabTitle }」分頁的選擇狀態
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = 取消
+ai-smart-form-fill-accept-tab-select-button =
+    .label = 完成
+ai-smart-form-fill-fill-form-button =
+    .label = 填寫表單
+ai-smart-form-fill-review-heading = 確認建議內容
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description = 已為 { $count } 個欄位產生建議。若內容有誤，可編輯或刪除。
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = 欄位
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = 跳到建議清單底部
+    .tooltiptext = 跳到底部
+ai-smart-form-fill-cancel-review-button =
+    .label = 取消
+ai-smart-form-fill-finding-suggestions = 正在搜尋建議項目
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = 停止搜尋建議
+ai-smart-form-fill-success-heading = 已將建議內容填入表單
+ai-smart-form-fill-success-description = 送出表單前請再次檢查，並填妥其餘欄位。
+ai-smart-form-fill-no-changes-heading = 未將任何資料填入表單
+ai-smart-form-fill-no-changes-description = 部分欄位可能有變更或已有內容。若要重試，請清除並選擇欄位，然後選擇「從其他來源填寫」。
+ai-smart-form-fill-no-suggestions-heading = 找不到任何建議
+ai-smart-form-fill-no-suggestions-description = 無法讀取這份表單，也無法從您選擇的來源找到適合的內容。改用其他來源可能會有幫助。
+ai-smart-form-fill-error-try-again-heading = 未將建議內容填入表單
+ai-smart-form-fill-error-try-again-description = 有些東西不對勁。請嘗試再次新增建議內容。
+ai-smart-form-fill-error-heading = 未加入建議內容
+ai-smart-form-fill-error-description = 有些東西不對勁。若要重試，請選擇表單欄位，然後選擇「從其他來源填寫」。
+ai-smart-form-fill-try-again-button =
+    .label = 重試

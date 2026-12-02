@@ -33,9 +33,6 @@ autofill-options-link = 表单自动填写选项
 credit-card-doorhanger-credit-cards-sync-checkbox = 在我的设备间同步所有保存的卡片
 credit-card-save-doorhanger-header = 要安全地保存此卡片吗？
 credit-card-save-doorhanger-description = { -brand-short-name } 会将卡号加密保存。安全码不会被保存。
-credit-card-save-doorhanger-description-security-code = { -brand-short-name } 会加密保存卡号和安全码，确保只有您能用其填写付款表单。
-credit-card-doorhanger-save-security-codes-checkbox =
-    .label = 一律保存付款方式的安全码。
 credit-card-capture-save-button =
     .label = 保存
     .accessKey = S
@@ -62,11 +59,6 @@ autofill-clear-form-label = 清除自动填写表单
 autofill-manage-addresses-label = 管理地址
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-payment-methods-label = 管理付款方式
-# Used as the primary label of an autofill drop down suggestion when the focused
-# field is the card security code. The card's masked number is shown underneath
-# it as the secondary label. "CVC" is a common abbreviation for the code printed
-# on a payment card; use whichever abbreviation is most familiar in your locale.
-autofill-card-security-code-label = 安全码
 
 ## The name of the security code printed on a payment card, as each card
 ## network calls it.
@@ -84,7 +76,9 @@ credit-card-security-code-name-other = 安全码
 ## masked card number. Each message is used for a different combination of the
 ## available details.
 ## Variables:
-##   $name (String): The cardholder name
+##   $name (String): The cardholder name. Keep the <span data-l10n-name="name">
+##     around it, so a long name can be cut off with an ellipsis. The details
+##     can be reordered.
 ##   $month (String): Two-digit month the card expires
 ##   $year (String): Two-digit year the card expires
 ##   $securityCode (String): The name of the card's security code, from one of
@@ -93,10 +87,27 @@ credit-card-security-code-name-other = 安全码
 credit-card-doorhanger-card-details-name = { $name }
 credit-card-doorhanger-card-details-expiration = { $month }/{ $year }
 credit-card-doorhanger-card-details-security-code = { $securityCode }
+credit-card-doorhanger-card-details-name-expiration-2 = <span data-l10n-name="name">{ $name }</span> | { $month }/{ $year }
+credit-card-doorhanger-card-details-name-security-code-2 = <span data-l10n-name="name">{ $name }</span> | { $securityCode }
 credit-card-doorhanger-card-details-name-expiration = { $name } | { $month }/{ $year }
 credit-card-doorhanger-card-details-name-security-code = { $name } | { $securityCode }
 credit-card-doorhanger-card-details-expiration-security-code = { $month }/{ $year } | { $securityCode }
+credit-card-doorhanger-card-details-name-expiration-security-code-2 = <span data-l10n-name="name">{ $name }</span> | { $month }/{ $year } | { $securityCode }
 credit-card-doorhanger-card-details-name-expiration-security-code = { $name } | { $month }/{ $year } | { $securityCode }
+
+## Details of the card shown on the credit card capture doorhanger, below the
+## masked card number. Each message is used for a different combination of the
+## available details.
+## Variables:
+##   $name (String): The cardholder name. Keep the <span data-l10n-name="name">
+##     around it, so a long name can be cut off with an ellipsis. The details
+##     can be reordered.
+##   $month (String): Two-digit month the card expires
+##   $year (String): Two-digit year the card expires
+##   $securityCode (String): The name of the card's security code, from one of
+##     the credit-card-security-code-name-* strings (for example "CVV")
+
+credit-card-doorhanger-card-details-name-2 = <span data-l10n-name="name">{ $name }</span>
 
 ## Used on the doorhanger when a saved card is submitted with changed details
 ## and security codes can be saved.
@@ -126,30 +137,12 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = 知道了
     .accessKey = D
-
-## The toggle turns saving security codes on and off. Its label describes the
-## current state: whether security codes are saved or not.
-
+# The toggle turns saving security codes on and off. The label stays the same
+# in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
     .label = 一律保存安全码
 credit-card-doorhanger-dont-save-security-codes-toggle =
     .label = 不保存安全码
-
-## Details of the card shown on the credit card capture doorhanger, below the
-## masked card number. Each message is used for a different combination of the
-## available details.
-## Variables:
-##   $name (String): The cardholder name
-##   $month (String): Two-digit month the card expires
-##   $year (String): Two-digit year the card expires
-
-credit-card-doorhanger-details-name = { $name }
-credit-card-doorhanger-details-expiration = { $month }/{ $year }
-credit-card-doorhanger-details-cvv = CVV 已保存
-credit-card-doorhanger-details-name-expiration = { $name }，{ $month }/{ $year }
-credit-card-doorhanger-details-name-cvv = { $name } | CVV 已保存
-credit-card-doorhanger-details-expiration-cvv = { $month }/{ $year } | CVV 已保存
-credit-card-doorhanger-details-name-expiration-cvv = { $name }，{ $month }/{ $year } | CVV 已保存
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 

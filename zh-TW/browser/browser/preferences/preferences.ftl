@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = 隱藏您的實際電子郵件地址，避免收到垃圾信。
     .label = 建議 { -relay-brand-name } 轉寄信箱
+preferences-window-lock-macos =
+    .description = { -brand-short-name } 會在電腦鎖定、睡眠或啟動螢幕保護程式後要求您輸入裝置密碼或使用 Passkey 解鎖。
+    .label = 自動鎖定隱私瀏覽視窗
+preferences-window-lock-windows =
+    .description = { -brand-short-name } 會在電腦鎖定後要求您輸入裝置密碼或使用 Passkey 解鎖。
+    .label = 自動鎖定隱私瀏覽視窗
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -220,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = 關閉多個分頁前先問我
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = 在隱私視窗中關閉多個分頁前，先詢問我
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -1509,6 +1518,26 @@ payment-moz-box-item =
     .label = { $cardNumber }
 # Used in place of payment-moz-box-item when a security code is saved alongside
 # the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .description = { $expDate } | { $securityCode } 已儲存
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .description = { $securityCode } 已儲存
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
 # code itself: "•••" stands for the hidden code, so keep it as is rather than
 # translating it into words.
 # Variables:
@@ -1528,23 +1557,6 @@ payment-moz-box-item-with-security-code-2 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-2 =
     .description = { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself. "CVV" is a common abbreviation for the security code printed on a
-# payment card; use whichever abbreviation is most familiar in your locale.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-payment-moz-box-item-with-security-code =
-    .description = { $expDate } | 已儲存 CVV
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code for a card that has a
-# saved security code but no expiry date to show alongside it.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-payment-moz-box-item-security-code-only =
-    .description = 已儲存 CVV
     .label = { $cardNumber }
 addresses-group =
     .label = 地址與更多資訊
