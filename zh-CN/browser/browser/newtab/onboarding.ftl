@@ -390,6 +390,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 在地址栏中�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = 随时可从“列出所有标签页”菜单重新打开标签页群组。
 tab-groups-onboarding-dismiss = 确定
+# "here" refers to the application menu button
+tab-groups-onboarding-auto-saved-title = 标签页群组会自动保存，可在此处找到。
 
 ## Multi Profiles feature onboarding messages
 
@@ -526,21 +528,36 @@ onboarding-refresh-gratitude-title = { -brand-short-name } 为您护航
 
 # "has your back" is an idiom suggesting support and protection
 onboarding-refresh-splash-screen-title = 现在起，{ -brand-product-name } 为您护航
+onboarding-refresh-hero-text = 不问行迹，一心护航。
 onboarding-refresh-tou-default = 用 { -brand-short-name } 打开所有链接
 onboarding-refresh-tou-pin =
     { PLATFORM() ->
         [macos] 将 { -brand-short-name } 保留在程序坞
        *[other] 将 { -brand-short-name } 添加到任务栏
     }
+onboarding-refresh-tou-default-unchecked = 每次浏览，都享内置保护
+onboarding-refresh-tou-pin-unchecked = 让唯一的主流独立浏览器触手可及
+onboarding-refresh-terms-of-use-with-links = 继续使用即表示您同意 <a data-l10n-name="terms_of_use">{ -brand-product-name } 使用条款</a>和我们的<a data-l10n-name="privacy_notice">隐私声明</a>。为帮助改进浏览器，{ -brand-product-name } 会向 { -vendor-short-name } 发送诊断和交互数据。
 onboarding-refresh-data-collection-link = 管理数据收集设置
 onboarding-refresh-primary-button = 继续
 onboarding-refresh-fro-import-header = 导入您的数据
+# "It" in "It stays yours" means the browsing data the user is importing (bookmarks, passwords, history).
+# Refers to personal data, indicating that ownership of imported data remains with the user.
+onboarding-refresh-fro-import-subtitle = 数据始终由您掌控。{ -brand-product-name } 绝不会出售个人数据。
 onboarding-refresh-fro-import-body = 您的个人数据始终属于您。{ -brand-product-name } 绝不会将其出售。
 onboarding-refresh-fro-skip-button = 跳过
 onboarding-refresh-fro-theme-header = 打造个性外观
 onboarding-refresh-tab-layout-header = 试试不同的标签页布局
+onboarding-refresh-fro-tab-layout-title = 选择新的标签页布局
 onboarding-refresh-tab-layout-top = 顶部
 onboarding-refresh-tab-layout-side = 侧边
+onboarding-refresh-tab-layout-minimal = 极简
+# Tooltip displayed on hover for minimal tabs image
+onboarding-minimal-tabs-tooltip =
+    .title = 浏览器窗口将标签页以小图标形式排列在最小化侧栏中，并显示于屏幕侧边。
+# Description for minimal tabs image
+onboarding-minimal-tabs-description =
+    .aria-description = 浏览器窗口将标签页以小图标形式排列在最小化侧栏中，并显示于屏幕侧边。
 
 ## Smart window switcher callout
 
@@ -579,3 +596,55 @@ smartwindow-sidebar-auto-open-callout-rejected-subtitle = 如果您改变了主�
 onboarding-theme-picker-title = 选取主题
 onboarding-theme-picker-subtitle = 为 { -brand-short-name } 添一抹色彩。
 onboarding-theme-picker-button-label = 保存并继续
+
+## Carousel navigation
+
+# Default accessible name for the row of pills used to move between carousel
+# cards. String means `Highlights of a feature` (feature is a noun).
+onboarding-carousel-nav =
+    .aria-label = 功能亮点
+
+## Welcome Back Onboarding
+
+welcome-back-onboarding-title = 全新功能，带来更多可能
+welcome-back-onboarding-primary-button-label = 开始浏览
+welcome-back-onboarding-secondary-button-label = 了解更多新功能
+# Pill label for features that allow you to tidy up your tabs
+welcome-back-onboarding-pill-label-tabs = 整理标签页
+welcome-back-onboarding-pill-label-vpn = 内置 VPN
+welcome-back-onboarding-pill-label-pdf = PDF 工具
+welcome-back-onboarding-card-label-tabs = 使用垂直标签页和群组，让标签页井井有条
+welcome-back-onboarding-card-label-vpn = 使用内置 VPN 保持隐匿
+welcome-back-onboarding-card-label-pdf = 编辑 PDF，添加高亮、签名
+welcome-back-onboarding-card-tilebutton-label = 试试看
+
+## New Tab Onboarding cards
+
+hnt-card-import-header = 只需片刻，即可完成 { -brand-short-name } 设置
+hnt-card-import-body = 从其他浏览器导入书签、密码等数据。
+hnt-card-import-primary-button = 导入数据
+hnt-card-default-body = { -brand-product-name } 是唯一不问行迹、一心护航的主流浏览器。
+hnt-card-default-primary-button = 用 { -brand-short-name } 打开链接
+hnt-card-pin-header = 一键打开 { -brand-short-name }
+hnt-card-pin-body =
+    { PLATFORM() ->
+        [macos] 从程序坞快速开始浏览，享受全程护航。
+       *[other] 从任务栏快速开始浏览，享受全程护航。
+    }
+hnt-card-mobile-header = 手机同享内置保护
+hnt-card-mobile-body = 下载移动版 { -brand-product-name }，随时随地享受额外隐私保护。
+hnt-card-mobile-primary-button2 = 下载移动版 { -brand-product-name }
+hnt-card-mobile-primary-button = 下载移动版 { -brand-product-name }。
+hnt-card-wallpaper-header = 选择新壁纸
+hnt-card-wallpaper-body = 换上喜爱的背景，让这一页亲切如家。
+hnt-card-wallpaper-primary-button = 开始定制
+hnt-card-taskbar-tabs-header = 将常用网址添加到 Windows 任务栏
+hnt-card-taskbar-tabs-body = 如打开应用般打开常用网站，同时仍享 { -brand-product-name } 全套保护。
+hnt-card-taskbar-tabs-primary-button = 将网站添加到任务栏
+hnt-card-extensions-header = 使用扩展，让 { -brand-short-name } 如狐添翼
+hnt-card-extensions-body = 使用广受欢迎的扩展，打造个性化浏览体验。
+hnt-card-extensions-primary-button = 探索
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = 一切就绪，请随心而行。
+hnt-card-last-card-header-end = 跟踪保护已开启。
