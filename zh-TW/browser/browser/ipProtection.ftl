@@ -152,6 +152,12 @@ site-rules-status-heading = 您的規則
 site-rules-description-exclusion = 已對此網站關閉 VPN 連線
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = 已對此網站開啟 VPN 連線
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = 已對其他網站開啟 VPN 連線
+    .aria-label = 已對其他網站開啟 VPN 連線
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = 已對其他網站關閉 VPN 連線
+    .aria-label = 已對其他網站關閉 VPN 連線
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -279,11 +285,6 @@ ipprotection-message-body-hide-location = 在 { -brand-product-name } 上網時�
 ipprotection-connection-status-generic-error-title-1 = 無法連線至 VPN
     .aria-label = 無法連線至 VPN
 ipprotection-connection-status-try-again-button = 重試
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = 不使用 VPN 繼續
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = 重試中…
-    .aria-label = 重試中…
 
 ## IP Protection bandwidth callouts
 

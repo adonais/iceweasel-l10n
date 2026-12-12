@@ -274,6 +274,9 @@ newtab-privacy-message-milestone-year-cta = 檢視保護成果
 #   $count (number) - Trackers blocked all-time
 newtab-privacy-message-milestone-total = 已封鎖 { $count } 組追蹤器。保護隱私的過程很有進展。
 newtab-privacy-message-milestone-total-cta = 檢視保護成果
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = 追蹤器越少，隱私越有保障。
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = （今天已封鎖超過 100 組追蹤器。）追蹤器少一點，隱私權更多一點。
 newtab-privacy-message-daily-cap-cta = 檢視保護成果
@@ -1034,7 +1037,7 @@ newtab-wallpaper-abstract-purple-green = 紫色與綠色漸層
 newtab-wallpaper-abstract-blue-purple-waves = 藍色與紫色波浪圖
 newtab-wallpaper-abstract-black-waves = 黑色波浪圖
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = 相片
 newtab-wallpaper-beach-at-sunrise = 海邊日出
@@ -1063,6 +1066,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = 在橘色背景的右邊邊緣有隻狐狸
 newtab-wallpaper-firefox-colorful-sky = 紫色夜空下翻湧著橘色波浪
 newtab-wallpaper-firefox-desert-dark = 狐狸坐在深紫色的沙漠中
@@ -1341,6 +1347,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = 必需付款或訂閱
 newtab-report-content-requires-payment-subscription-learn-more = 更多資訊
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = 回報
 newtab-report-cancel = 取消
 newtab-report-submit = 送出
 newtab-toast-thanks-for-reporting =
@@ -1536,9 +1546,6 @@ newtab-promo-card-dismiss-button =
 newtab-crossword-widget-open-menu-button =
     .aria-label = 開啟填字遊戲選單
     .title = 開啟填字遊戲選單
-# Context menu item linking to the Particle website, the provider of the
-# crossword. “Particle” is a brand name and should not be translated.
-newtab-crossword-menu-powered-by-particle = 由 Particle 提供
 
 ## Strings introduced by the Nova redesign of the Timer widget
 

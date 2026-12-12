@@ -562,6 +562,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = 一個將分頁用小圖示在畫面側邊的最小化側邊欄顯示的瀏覽器視窗。
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI 功能始終由您決定
+onboarding-refresh-ai-killswitch-use-label = 使用 { -brand-short-name } 的 AI 功能
+onboarding-refresh-ai-killswitch-use-body = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-block-label = 封鎖 { -brand-short-name } 的 AI 功能
+onboarding-refresh-ai-killswitch-block-body = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-notice = AI 控制項目無法影響 Google 搜尋結果，也不會影響您開啟的網站當中的 AI 功能。
+onboarding-refresh-ai-killswitch-block-notice-link = 獲得更多詳細資訊
+onboarding-refresh-primary-button-save-start = 儲存並開始上網
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = 挑選一套模型於側邊欄 AI 功能使用
+onboarding-refresh-dont-use-model-choice = 不要在 { -brand-short-name } 側邊欄中使用 AI
 
 ## Smart window switcher callout
 
@@ -638,7 +660,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = 在手機上也享有內建防護
 hnt-card-mobile-body = 下載 { -brand-product-name } 行動版，讓您隨時隨地上網都有更多隱私保護。
 hnt-card-mobile-primary-button2 = 下載 { -brand-product-name } 行動版
-hnt-card-mobile-primary-button = 下載 { -brand-product-name } 行動版。
 hnt-card-wallpaper-header = 挑選全新背景圖
 hnt-card-wallpaper-body = 選擇您喜愛的背景，讓這個畫面更有家的感覺。
 hnt-card-wallpaper-primary-button = 開始自訂

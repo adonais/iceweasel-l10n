@@ -232,6 +232,8 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = 适合用来分析 { -brand-shorter-name } 的性能。
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-label =
+    .label = 基准测试
 profiler-popup-presets-graphics-description = 排查 { -brand-shorter-name } 图形（显卡、显示）Bug 时使用。
 profiler-popup-presets-graphics-label =
     .label = 图形
@@ -324,6 +326,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = 帮助和反馈
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = 帮助
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

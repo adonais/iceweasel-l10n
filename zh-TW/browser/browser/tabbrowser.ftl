@@ -190,6 +190,15 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — 已關閉
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — 分頁群組
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — 目前視窗
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — 摺疊的分頁群組
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — 目前視窗
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — 目前視窗

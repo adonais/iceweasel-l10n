@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = 對 { -brand-shorter-name } 進行效能檢測的建議預設值。
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = 於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。
+profiler-popup-presets-benchmark-label =
+    .label = 效能測試
 profiler-popup-presets-graphics-description = 於 { -brand-shorter-name } 診斷圖形 Bug 時的預設值。
 profiler-popup-presets-graphics-label =
     .label = 圖形
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = 說明與檢舉
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = 說明
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

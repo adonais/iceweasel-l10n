@@ -118,7 +118,7 @@ restart-later = 稍後再重新啟動
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> 此設定受 <strong>{ $name }</strong> 控制。
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -142,6 +142,30 @@ extension-controlled-enable-2 = 請到<a data-l10n-name="addons-link">擴充套�
 # This string is shown to notify the user that their home page or new tab preferences
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } 會控制您的部分首頁設定。
+
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = 此設定受 <strong>{ $name }</strong> 控制。
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = 使用 <strong>{ $name }</strong> 必須開啟容器分頁功能。
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = 此設定受 <strong>{ $name }</strong> 控制。
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> 會控制 { -brand-short-name } 連線到網際網路的方式。
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> 控制您的 DNS over HTTPS 設定。
 
 ## Preferences UI Search Results
 
@@ -266,6 +290,23 @@ containers-disable-alert-ok-button = 關閉 { $tabCount } 個容器分頁
 ##
 
 containers-disable-alert-cancel-button = 保持開啟
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = 要刪除「{ $name }」容器嗎？
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs = { -brand-short-name } 將關閉此容器中開啟的 { $tabCount } 個分頁，並清除其中的 Cookie 與網站資料。您也會從此容器中使用的網站登出。
+containers-delete-alert-msg = { -brand-short-name } 將清除此容器中的 Cookie 與網站資料，您也會從此容器中使用的網站登出。
+containers-delete-alert-ok-button = 刪除
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = 除非您選擇刪除，否則此容器的瀏覽紀錄將保留在容器之外。
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox = 也刪除此容器的瀏覽紀錄（{ $pageCount } 個頁面）
 containers-remove-alert-title = 要移除這個容器嗎？
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1535,28 +1576,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } 已儲存
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = 地址與更多資訊

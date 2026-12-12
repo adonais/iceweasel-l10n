@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] 下拉显示历史
            *[other] 右击或下拉显示历史
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = 复制选中内容
+    .accesskey = C
 
 ## Back
 
@@ -27,6 +33,15 @@ navbar-tooltip-back-3 =
     .value = 转到上一页 ({ $shortcut })
 toolbar-button-back-3 =
     .label = 后退
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .aria-label = 后退
+    .tooltiptext = 转到上一页
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = 转到上一页
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +70,15 @@ navbar-tooltip-forward-3 =
     .value = 转到下一页 ({ $shortcut })
 toolbar-button-forward-3 =
     .label = 前进
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .aria-label = 前进
+    .tooltiptext = 转到下一页
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = 转到下一页
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
