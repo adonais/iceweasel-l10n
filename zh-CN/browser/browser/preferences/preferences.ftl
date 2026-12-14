@@ -1973,6 +1973,23 @@ notifications-empty-message =
 notifications-no-results-message =
     .label = 没有符合搜索条件的网站通知。
 
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = 始终
+notifications-option-never =
+    .label = 永不
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = 允许
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =

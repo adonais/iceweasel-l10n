@@ -1082,6 +1082,19 @@ newtab-wallpaper-firefox-sky-light = 柔和天空下的明亮山峦
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = 红色背景上的雷克瑟姆队队徽
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit 头戴太阳镜，套着游泳圈在白天的泳池中漂浮
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit 头戴太阳镜，套着游泳圈在夜晚的泳池中漂浮
+newtab-wallpaper-firefox-seasonal-new-year-light = 明亮的天空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
+newtab-wallpaper-firefox-seasonal-new-year-dark = 夜晚的星空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
+newtab-wallpaper-firefox-seasonal-winter-light = 白天，戴着针织帽的 Kit 看着雪地里狐狸造型的雪人
+newtab-wallpaper-firefox-seasonal-winter-dark = 夜晚，戴着针织帽的 Kit 看着雪地里狐狸造型的雪人
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1829,6 +1842,32 @@ newtab-nova-customization-callout-header = 为 { -brand-product-name } 添上您
 newtab-nova-customization-callout-message = 体验明亮或深邃主题和壁纸，让全新的 { -brand-product-name } 更具个性。
 newtab-nova-customization-callout-primary-button =
     .label = 选择外观
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = 温馨季节新壁纸
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = 白雪皑皑度冬日，喜气洋洋迎新春。为岁末年初换个心仪氛围。
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = 夏日风情新壁纸
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = 换上心仪氛围，沐阳光，庆新年。
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = 探索壁纸
 
 ## Strings for the Clock widget
 

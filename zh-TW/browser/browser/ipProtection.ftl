@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = 加上一層隱私保護
 ipprotection-feature-introduction-title-privacy-1 = 透過內建 VPN 功能，為隱私再添一層防護
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">{ -brand-product-name } 的內建 VPN</a> 可幫助保護您的上網安全。從多個連線位置任選，讓您上網更有隱私。
 ipprotection-feature-introduction-link-text-privacy-3 = 從多個地點任選，隱藏您的實際上網位置，讓<a data-l10n-name="learn-more-vpn">上網更有隱私</a>。
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = 在您上網時隱藏實際所在地點，以獲得<a data-l10n-name="learn-more-vpn">更多隱私保障</a>。您可以只針對特定網站開啟或關閉 VPN。
 ipprotection-feature-introduction-text-summer-promo-1 = 開啟後即可讓您上網更有隱私。即日起至 8 月 31 日止可<a data-l10n-name="summer-promo-link">獲得無限流量</a>與更多連線位置。
 ipprotection-feature-introduction-title-summer-promo = 準備要旅行嗎？讓隱私隨身帶著走。
 ipprotection-feature-introduction-description-summer-promo = 使用 { -brand-product-name } 內建的 VPN 讓您走得更遠：更多地點、流量不設限。即日起至 8 月 31 日止。
 ipprotection-feature-introduction-link-text-private-browsing-2 = 請使用我們全新推出的<a data-l10n-name="learn-more-vpn">內建 VPN</a> 功能，來隱藏所在位置，並保護您的資料，就算在隱私瀏覽視窗中也能受到保護。
 ipprotection-feature-introduction-description-private-browsing = 隱藏您的實際所在位置，就算是在隱私視窗中也能獲得額外保護。
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = 協助您在上網時隱藏實際所在位置。您可以設定規則，在需要<a data-l10n-name="learn-more-vpn">加強隱私</a>時，或需要開啟特定地點網站時才開啟 VPN；不需要時可維持關閉。
 ipprotection-feature-introduction-title-captive-portal = 透過公共 Wi-Fi 上網嗎？請試用 { -brand-product-name } 的內建 VPN。
 ipprotection-feature-introduction-description-captive-portal = 隱藏您的實際所在位置，就算是使用公共 Wi-Fi 也能獲得額外保護。
@@ -126,6 +124,15 @@ ipprotection-holiday-promo-description = 透過內建 VPN 功能，讓您上網�
 ipprotection-holiday-promo-primary-button = 開啟 VPN
 ipprotection-holiday-promo-secondary-button = 知道了！
 ipprotection-holiday-promo-title-1 = 1 月 31 日前可無限流量使用 VPN
+
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = VPN 無限流量將於 1 月 31 日截止
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = 使用公共 Wi-Fi 上網，或進行線上購物嗎？透過 VPN 瀏覽可協助保護您的上網隱私。自 2 月 1 日起將恢復適用每月 { $maxUsage } GB 的流量限制。
 
 ## Panel
 
@@ -249,6 +256,8 @@ ipprotection-connection-status-generic-error-try-again = 請稍候再試。
 ipprotection-connection-status-network-error-title-1 = 請檢查您的網際網路連線是否正常
     .aria-label = 請檢查您的網際網路連線是否正常
 ipprotection-connection-status-network-error-description = 請連線到網際網路，再嘗試開啟 VPN。
+ipprotection-connection-status-blocked-error-title-2 = 無法連線至 VPN
+    .aria-label = 無法連線至 VPN
 ipprotection-connection-status-blocked-error-title-1 = 無法使用 VPN
     .aria-label = 無法使用 VPN
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -285,6 +294,11 @@ ipprotection-message-body-hide-location = 在 { -brand-product-name } 上網時�
 ipprotection-connection-status-generic-error-title-1 = 無法連線至 VPN
     .aria-label = 無法連線至 VPN
 ipprotection-connection-status-try-again-button = 重試
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = 關閉 VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = 連線中…
+    .aria-label = 連線中…
 
 ## IP Protection bandwidth callouts
 

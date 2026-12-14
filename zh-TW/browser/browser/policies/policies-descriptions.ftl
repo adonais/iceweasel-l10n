@@ -39,6 +39,7 @@ policy-ClearOnShutdown = 結束 { -brand-short-name } 時清除瀏覽資料
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = 開啟 TLS 的 CNSA 2.0 ML-KEM-1024 金鑰協定。
+policy-CompressionDictionaryTransportEnabled = 開啟或關閉 HTTP 壓縮字典。
 policy-ContentAnalysis = 啟用或停用與資料外洩防護軟體之間的連線。
 policy-Cookies = 允許或拒絕網站設定 Cookie。
 # Containers in this context is referring to container tabs in Firefox.
@@ -90,6 +91,9 @@ policy-EnableTrackingProtection = 開啟或關閉內容封鎖功能，並可選�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = 開啟或關閉加密媒體擴充功能，並可選擇鎖定該功能。
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = 針對特定網域，關閉特定檔案類型副檔名的警告。
+policy-ExtensionInstallAllowlist = 使用「*」封鎖所有擴充套件時，可不被封鎖的擴充套件 ID。
+policy-ExtensionInstallBlocklist = 禁止安裝的擴充套件 ID。使用「*」封鎖所有擴充套件。
+policy-ExtensionInstallForcelist = 自動安裝且無法停用或移除的擴充套件 ID。
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

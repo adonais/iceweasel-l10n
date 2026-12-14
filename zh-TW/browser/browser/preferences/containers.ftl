@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = 新增網站
+containers-site-window-edit =
+    .title = 編輯網站
 containers-site-label =
     .label = 網站
     .placeholder = example.com
 containers-site-container-label =
     .label = 容器
+containers-site-include-subdomains =
+    .description = 例如：blog.mozilla.org
+    .label = 包含子網域
 containers-site-dialog =
     .buttonlabelaccept = 儲存
     .buttonaccesskeyaccept = S
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = 請輸入有效的網域或子網域，例如 example.com 或 blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = 請輸入有效、HTTPS 開頭的網站

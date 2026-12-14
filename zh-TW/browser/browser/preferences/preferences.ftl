@@ -1087,6 +1087,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = 新增網站
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = 包含子網域
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = 編輯 { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = 刪除 { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1952,6 +1963,18 @@ notifications-list-header-state = 允許通知
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = 網站
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } 的通知
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = 移除 { $site }
+    .title = 移除
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1971,6 +1994,38 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = 沒有任何符合您搜尋條件的網站通知。
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = 總是
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = 當 { -brand-short-name } 啟動時
+notifications-option-never =
+    .label = 永不
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = 允許
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = 已將 { $site } 設為「總是」
+notifications-announce-allow = 已將 { $site } 設為「允許」
+notifications-announce-when-open = 已將 { $site } 設為「當 { -brand-short-name } 啟動時」
+notifications-announce-never = 已將 { $site } 設為「永不」
+notifications-announce-removed = 已移除 { $site }
 
 ## Privacy Section - Data Collection
 
@@ -2159,6 +2214,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = 使用您的預設 DNS 解析器。
     .label = 關閉
+preferences-doh-advanced-button-on =
+    .description = 已開啟 DNS over HTTPS。
+    .label = 進階設定
+preferences-doh-advanced-button-off =
+    .description = 已關閉 DNS over HTTPS。
+    .label = 進階設定
 preferences-doh-advanced-button =
     .label = 進階設定
 preferences-doh-advanced-section =
@@ -2180,6 +2241,16 @@ preferences-doh-fallback-label =
     .label = 無法使用安全 DNS 時，總是警告我
 preferences-doh-status-item-off =
     .message = DNS over HTTPS 已關閉
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS 已關閉
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = 目前尚不支援於 { $region } 自動使用 DNS over HTTPS。
+preferences-doh-off-reason-region-unknown = { -brand-short-name } 無法判斷您所在的地區。
+preferences-doh-off-reason-user = 您在下方選擇「關閉」。
+preferences-doh-off-reason-manual = about:config 中的偏好設定已覆蓋自動設定。
+preferences-doh-off-reason-pending = { -brand-short-name } 仍在檢查您的網路連線。
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2213,6 +2284,20 @@ preferences-doh-custom-provider-label =
     .aria-label = 輸入自訂提供者網址
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = 您的網路已強制啟用 Google 安全搜尋。
+preferences-doh-heuristic-youtube = 您的網路已強制啟用 YouTube 限制模式。
+preferences-doh-heuristic-zscaler-canary = 您的網路使用 Zscaler Shift。
+preferences-doh-heuristic-canary = 您的網路要求 { -brand-short-name } 不使用 DNS over HTTPS。
+preferences-doh-heuristic-browser-parent = 已開啟家長監護功能。
+preferences-doh-heuristic-policy = 您的 { -brand-short-name } 受到組織管理。
+preferences-doh-heuristic-vpn = VPN 使用中。
+preferences-doh-heuristic-proxy = 代理伺服器使用中。
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = 您的系統已設定「名稱解析原則表」規則。
 
 ## Connection and software security section
 

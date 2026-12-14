@@ -232,7 +232,7 @@ intl-regional-prefs = 區域偏好設定
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = 遠端除錯（Chromium 通訊協定）
 remote-debugging-accepting-connections = 接受連線
@@ -346,6 +346,7 @@ sandbox-proc-type-content = 內容
 sandbox-proc-type-file = 檔案內容
 sandbox-proc-type-media-plugin = 媒體外掛程式
 sandbox-proc-type-data-decoder = 資料解碼器
+sandbox-proc-type-utility = 小工具
 startup-cache-title = 啟動快取
 startup-cache-disk-cache-path = 磁碟快取路徑
 startup-cache-ignore-disk-cache = 忽略磁碟快取
